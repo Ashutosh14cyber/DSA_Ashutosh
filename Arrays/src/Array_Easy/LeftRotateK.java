@@ -1,4 +1,4 @@
-package arrays;
+package Array_Easy;
 import java.util.*;
 /*Left rotation by k means shifting the array k times to the left.
 

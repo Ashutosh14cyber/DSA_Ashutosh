@@ -1,4 +1,4 @@
-package arrays;
+package Array_Easy;
 import java.util.*;
 
 public class Second_Largest {

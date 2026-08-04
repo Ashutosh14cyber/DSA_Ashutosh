@@ -1,4 +1,4 @@
-package arrays;
+package Array_Easy;
 import java.util.*;
 //Two Pointer Technique
 /*Precondition: The array must be sorted first (otherwise duplicates won’t be adjacent).

@@ -1,4 +1,4 @@
-package arrays;
+package Array_Easy;
 import java.util.*;
 /*Left rotation by one means every element shifts one position to the left.
 

@@ -1,4 +1,4 @@
-package arrays;
+package Array_Easy;
 
 import java.util.*;
 /*CONCEPT and dry run

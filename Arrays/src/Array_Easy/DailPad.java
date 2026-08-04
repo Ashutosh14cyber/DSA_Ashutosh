@@ -1,4 +1,4 @@
-package arrays;
+package Array_Easy;
 
 public class DailPad {
 

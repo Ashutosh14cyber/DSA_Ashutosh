@@ -1,4 +1,4 @@
-package arrays;
+package Array_Easy;
 /*You are given an array of size n containing numbers from 1 to n+1, but one number is missing.
 👉 Task: Find the missing number.
 arr = [1, 2, 4, 5, 6]
